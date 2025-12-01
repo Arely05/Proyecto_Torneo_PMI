@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/toolbar" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <EditText
+            android:id="@+id/NameEquipo"
+            android:layout_width="290dp"
+            android:layout_height="54dp"
+            android:ems="10"
+            android:hint="Introduce el nombre del equipo"
+            android:inputType="text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.05" />
+
+        <EditText
+            android:id="@+id/NameCapitan"
+            android:layout_width="294dp"
+            android:layout_height="55dp"
+            android:ems="10"
+            android:hint="Introduce el nombre del capitán"
+            android:inputType="text"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/NameEquipo"
+            app:layout_constraintVertical_bias="0"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/TelContacto"
+            android:layout_width="293dp"
+            android:layout_height="50dp"
+            android:ems="10"
+            android:hint="Introduce el teléfono de contacto"
+            android:inputType="phone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/NameCapitan"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/HoraInscripcion"
+            android:layout_width="290dp"
+            android:layout_height="65dp"
+            android:ems="10"
+            android:hint="Introduce la hora de inscripción"
+            android:inputType="time"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/TelContacto"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/FechaInscripcion"
+            android:layout_width="283dp"
+            android:layout_height="69dp"
+            android:ems="10"
+            android:hint="Introduce la fecha de inscripción"
+            android:inputType="date"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/HoraInscripcion"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/Pago"
+            android:layout_width="289dp"
+            android:layout_height="63dp"
+            android:ems="10"
+            android:hint="Introduce el pago"
+            android:inputType="number"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/FechaInscripcion"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Agregar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/Pago"
+            android:layout_marginTop="24dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
